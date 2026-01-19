@@ -1,0 +1,72 @@
+[2026-01-19 18:33:54] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP START ===
+[2026-01-19 18:33:57] INFO  com.blazedemo.tests.BookingTests - Browser started
+[2026-01-19 18:33:57] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP END ===
+[2026-01-19 18:33:57] INFO  com.blazedemo.listeners.TestListener - START TEST: TC01_searchFlights_shouldOpenFlightsPage
+[2026-01-19 18:33:57] INFO  com.blazedemo.tests.BookingTests - STEP 1: Open home page
+[2026-01-19 18:33:59] INFO  com.blazedemo.tests.BookingTests - STEP 2: Select cities and search flights
+[2026-01-19 18:34:00] INFO  com.blazedemo.tests.BookingTests - ASSERT: Header contains route
+[2026-01-19 18:34:00] INFO  com.blazedemo.listeners.TestListener - END TEST (PASS): TC01_searchFlights_shouldOpenFlightsPage
+[2026-01-19 18:34:00] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN START ===
+[2026-01-19 18:34:00] INFO  com.blazedemo.tests.BookingTests - Browser closed
+[2026-01-19 18:34:00] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN END ===
+[2026-01-19 18:34:00] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP START ===
+[2026-01-19 18:34:01] INFO  com.blazedemo.tests.BookingTests - Browser started
+[2026-01-19 18:34:01] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP END ===
+[2026-01-19 18:34:01] INFO  com.blazedemo.listeners.TestListener - START TEST: TC02_chooseFlight_shouldOpenPurchasePage
+[2026-01-19 18:34:01] INFO  com.blazedemo.tests.BookingTests - STEP 1: Open home page and search flights
+[2026-01-19 18:34:03] INFO  com.blazedemo.tests.BookingTests - STEP 2: Choose first flight
+[2026-01-19 18:34:04] INFO  com.blazedemo.tests.BookingTests - ASSERT: Purchase page header is displayed
+[2026-01-19 18:34:04] INFO  com.blazedemo.listeners.TestListener - END TEST (PASS): TC02_chooseFlight_shouldOpenPurchasePage
+[2026-01-19 18:34:04] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN START ===
+[2026-01-19 18:34:04] INFO  com.blazedemo.tests.BookingTests - Browser closed
+[2026-01-19 18:34:04] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN END ===
+[2026-01-19 18:34:04] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP START ===
+[2026-01-19 18:34:05] INFO  com.blazedemo.tests.BookingTests - Browser started
+[2026-01-19 18:34:05] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP END ===
+[2026-01-19 18:34:05] INFO  com.blazedemo.listeners.TestListener - START TEST: TC03_purchase_shouldShowConfirmationAndId
+[2026-01-19 18:34:05] INFO  com.blazedemo.tests.BookingTests - STEP 1: Open home page and search flights
+[2026-01-19 18:34:07] INFO  com.blazedemo.tests.BookingTests - STEP 2: Choose first flight
+[2026-01-19 18:34:07] INFO  com.blazedemo.tests.BookingTests - STEP 3: Fill passenger & payment data
+[2026-01-19 18:34:09] INFO  com.blazedemo.tests.BookingTests - ASSERT 1: Confirmation page header is correct
+[2026-01-19 18:34:09] INFO  com.blazedemo.tests.BookingTests - ASSERT 2: Purchase ID is not empty
+[2026-01-19 18:34:09] INFO  com.blazedemo.listeners.TestListener - END TEST (PASS): TC03_purchase_shouldShowConfirmationAndId
+[2026-01-19 18:34:09] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN START ===
+[2026-01-19 18:34:09] INFO  com.blazedemo.tests.BookingTests - Browser closed
+[2026-01-19 18:34:09] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN END ===
+[2026-01-19 18:34:10] INFO  com.blazedemo.listeners.TestListener - Extent report generated: reports/ExtentReport.html
+[2026-01-19 18:35:01] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP START ===
+[2026-01-19 18:35:03] INFO  com.blazedemo.tests.BookingTests - Browser started
+[2026-01-19 18:35:03] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP END ===
+[2026-01-19 18:35:03] INFO  com.blazedemo.listeners.TestListener - START TEST: TC01_searchFlights_shouldOpenFlightsPage
+[2026-01-19 18:35:03] INFO  com.blazedemo.tests.BookingTests - STEP 1: Open home page
+[2026-01-19 18:35:07] INFO  com.blazedemo.tests.BookingTests - STEP 2: Select cities and search flights
+[2026-01-19 18:35:08] INFO  com.blazedemo.tests.BookingTests - ASSERT: Header contains route
+[2026-01-19 18:35:08] INFO  com.blazedemo.listeners.TestListener - END TEST (PASS): TC01_searchFlights_shouldOpenFlightsPage
+[2026-01-19 18:35:08] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN START ===
+[2026-01-19 18:35:08] INFO  com.blazedemo.tests.BookingTests - Browser closed
+[2026-01-19 18:35:08] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN END ===
+[2026-01-19 18:35:08] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP START ===
+[2026-01-19 18:35:09] INFO  com.blazedemo.tests.BookingTests - Browser started
+[2026-01-19 18:35:09] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP END ===
+[2026-01-19 18:35:09] INFO  com.blazedemo.listeners.TestListener - START TEST: TC02_chooseFlight_shouldOpenPurchasePage
+[2026-01-19 18:35:09] INFO  com.blazedemo.tests.BookingTests - STEP 1: Open home page and search flights
+[2026-01-19 18:35:12] INFO  com.blazedemo.tests.BookingTests - STEP 2: Choose first flight
+[2026-01-19 18:35:12] INFO  com.blazedemo.tests.BookingTests - ASSERT: Purchase page header is displayed
+[2026-01-19 18:35:12] INFO  com.blazedemo.listeners.TestListener - END TEST (PASS): TC02_chooseFlight_shouldOpenPurchasePage
+[2026-01-19 18:35:12] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN START ===
+[2026-01-19 18:35:12] INFO  com.blazedemo.tests.BookingTests - Browser closed
+[2026-01-19 18:35:12] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN END ===
+[2026-01-19 18:35:12] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP START ===
+[2026-01-19 18:35:13] INFO  com.blazedemo.tests.BookingTests - Browser started
+[2026-01-19 18:35:13] INFO  com.blazedemo.tests.BookingTests - === TEST SETUP END ===
+[2026-01-19 18:35:13] INFO  com.blazedemo.listeners.TestListener - START TEST: TC03_purchase_shouldShowConfirmationAndId
+[2026-01-19 18:35:13] INFO  com.blazedemo.tests.BookingTests - STEP 1: Open home page and search flights
+[2026-01-19 18:35:15] INFO  com.blazedemo.tests.BookingTests - STEP 2: Choose first flight
+[2026-01-19 18:35:16] INFO  com.blazedemo.tests.BookingTests - STEP 3: Fill passenger & payment data
+[2026-01-19 18:35:17] INFO  com.blazedemo.tests.BookingTests - ASSERT 1: Confirmation page header is correct
+[2026-01-19 18:35:17] INFO  com.blazedemo.tests.BookingTests - ASSERT 2: Purchase ID is not empty
+[2026-01-19 18:35:17] INFO  com.blazedemo.listeners.TestListener - END TEST (PASS): TC03_purchase_shouldShowConfirmationAndId
+[2026-01-19 18:35:17] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN START ===
+[2026-01-19 18:35:18] INFO  com.blazedemo.tests.BookingTests - Browser closed
+[2026-01-19 18:35:18] INFO  com.blazedemo.tests.BookingTests - === TEST TEARDOWN END ===
+[2026-01-19 18:35:18] INFO  com.blazedemo.listeners.TestListener - Extent report generated: reports/ExtentReport.html
